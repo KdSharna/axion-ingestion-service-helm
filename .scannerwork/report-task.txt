@@ -1,0 +1,6 @@
+projectKey=axion-ingestion-service
+serverUrl=http://localhost:9000
+serverVersion=25.12.0.117093
+dashboardUrl=http://localhost:9000/dashboard?id=axion-ingestion-service
+ceTaskId=f63a63ff-9161-448a-95b1-46fb2189b90a
+ceTaskUrl=http://localhost:9000/api/ce/task?id=f63a63ff-9161-448a-95b1-46fb2189b90a
